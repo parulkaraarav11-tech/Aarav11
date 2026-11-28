@@ -1,2 +1,24 @@
 # Aarav11
-A personal developer profile showcasing my interests in Python, Robotics, IoT, Automation, and virtual prototyping. I share my projects, experiments, learning journey, and ideas as I explore technology and build smart systems.
+# Hi, I'm a Robotics & IoT Enthusiast! 🤖
+
+### Python | Robotics | IoT | Automation
+
+I'm interested in building smart systems, automation projects, and virtual prototypes using Python and IoT concepts.
+
+## 🔧 Skills & Interests
+- Python Programming
+- IoT & Smart Systems
+- Robotics & Automation
+- Virtual Prototyping
+- Sensor-Based Systems
+
+## 🚀 Projects
+- 🌱 Smart Plant Monitoring System
+- 🏠 Smart Room Automation
+- 📊 Sensor Data Dashboard
+
+## 🌱 Currently Learning
+Python, IoT, Robotics, Electronics, and Automation.
+
+---
+*Learning, building, experimenting, and improving every day.*
